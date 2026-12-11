@@ -8,9 +8,9 @@ Welcome to my GitHub profile! I'm passionate about continuous learning and solvi
 
 
 ## 🚀 About Me  
-- 💻 Focused on AI/ML, software development, and data 
+- 💻 Interested in AI/ML, data science, software engineering and cybersecurity
 - 🧑🏼‍💻 Experienced with Python, SQL, and popular data science libraries  
-- ✅ Keeping up to date with main developments in tech
+- ✅ Keeping up to date with main developments in tech field
 
 
 ## 🛠️ Tech Stack  
