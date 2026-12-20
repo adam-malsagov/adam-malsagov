@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Adam
 
-Welcome to my GitHub profile! I'm passionate about continuous learning and solving challenging problems.
+Welcome to my GitHub profile! I'm passionate about continuous learning and solving challenging problems to develop my skills.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,anaconda,postgres,sqlite,git,linux,pytorch" />
@@ -23,7 +23,6 @@ Welcome to my GitHub profile! I'm passionate about continuous learning and solvi
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
